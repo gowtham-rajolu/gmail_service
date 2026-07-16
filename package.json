@@ -1,0 +1,38 @@
+{
+  "name": "gmail_server",
+  "version": "1.0.0",
+  "description": "A gmail servive used for my projects for autentication, notfying the users about applications which i build",
+  "keywords": [
+    "gmail_service",
+    "gmail",
+    "using",
+    "nodejs",
+    "gmail",
+    "using",
+    "express.js"
+  ],
+  "homepage": "https://github.com/gowtham-rajolu/gmail_service#readme",
+  "bugs": {
+    "url": "https://github.com/gowtham-rajolu/gmail_service/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gowtham-rajolu/gmail_service.git"
+  },
+  "license": "ISC",
+  "author": "Rajolu Gowtham",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "test",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.0",
+    "helmet": "^8.3.0",
+    "nodemailer": "^9.0.3"
+  }
+}
